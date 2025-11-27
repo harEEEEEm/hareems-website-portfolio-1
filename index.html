@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Portfolio - Hareem Farrukh</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      scroll-behavior: smooth;
+
+    }
+
+
+
+    body {
+
+      font-family: 'Segoe UI', sans-serif;
+
+      background-color: #0d0b1a;
+
+      color: #fff;
+
+    }
+
+
+
+    header {
+
+      background-color: #1a1333;
+
+      padding: 20px 40px;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+    }
+
+
+
+    nav ul {
+
+      list-style: none;
+
+      display: flex;
+
+      gap: 30px;
+
+    }
+
+
+
+    nav ul li a {
+
+      text-decoration: none;
+
+      color: #fff;
+
+      font-weight: 500;
+
+      transition: color 0.3s ease;
+
+    }
+
+
+
+    nav ul li a:hover {
+
+      color: #a64aff;
+
+    }
+
+
+
+    .subscribe-btn {
+
+      background-color: #a64aff;
+
+      color: #fff;
+
+      border: none;
+
+      padding: 10px 20px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: background-color 0.3s ease;
+
+    }
+
+
+
+    .subscribe-btn:hover {
+
+      background-color: #4f158c;
+
+    }
+
+
+
+    .intro-section {
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      padding: 80px 60px;
+
+      background-color: #0d0b1a;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    .intro-text {
+
+      max-width: 600px;
+
+    }
+
+
+
+    .intro-text h1 {
+
+      font-size: 48px;
+
+      margin-bottom: 20px;
+
+      color: #a64aff;
+
+    }
+
+
+
+    .intro-text p {
+
+      font-size: 20px;
+
+      margin-bottom: 30px;
+
+    }
+
+
+
+    .email-form input[type="email"] {
+
+      padding: 10px;
+
+      font-size: 16px;
+
+      border: none;
+
+      border-radius: 5px;
+
+      margin-right: 10px;
+
+      width: 250px;
+
+    }
+
+
+
+    .email-form button {
+
+      padding: 10px 20px;
+
+      font-size: 16px;
+
+      background-color: #a64aff;
+
+      color: #fff;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: background-color 0.3s ease;
+
+    }
+
+
+
+    .email-form button:hover {
+
+      background-color: #4f158c;
+
+    }
+
+
+
+    .intro-image img {
+
+      width: 300px;
+
+      border-radius: 50%;
+
+      border: 4px solid #a64aff;
+
+    }
+
+
+
+    .about-section {
+
+      display: flex;
+
+      flex-direction: row;
+
+      align-items: center;
+
+      justify-content: center;
+
+      padding: 60px 20px;
+
+      background-color: #1a1333;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    .about-image {
+
+      flex: 1;
+
+      text-align: center;
+
+    }
+
+
+
+    .about-image img {
+
+      width: 250px;
+
+      border-radius: 10px;
+
+      filter: grayscale(100%);
+
+    }
+
+
+
+    .about-content {
+
+      flex: 2;
+
+      padding: 0 40px;
+
+    }
+
+
+
+    .about-content h2 {
+
+      font-size: 36px;
+
+      color: #a64aff;
+
+      margin-bottom: 10px;
+
+    }
+
+
+
+    .about-content h3 {
+
+      font-size: 24px;
+
+      margin-bottom: 20px;
+
+    }
+
+
+
+    .about-content p {
+
+      font-size: 16px;
+
+      line-height: 1.6;
+
+      margin-bottom: 30px;
+
+    }
+
+
+
+    .about-content button {
+
+      background-color: #a64aff;
+
+      color: #fff;
+
+      border: none;
+
+      padding: 12px 24px;
+
+      font-size: 16px;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: background-color 0.3s ease;
+
+    }
+
+
+
+    .about-content button:hover {
+
+      background-color: #4f158c;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+
+
+<header>
+
+  <nav>
+
+    <ul>
+
+      <li><a href="#home">Home</a></li>
+
+      <li><a href="#about">About Me</a></li>
+
+      <li><a href="secondpage.html#services">Experience</a></li>
+
+    <li><a href="secondpage.html#skills">Skills</a></li>
+
+      <li><a href="secondpage.html#projects">Projects</a></li>
+
+      <li><a href="secondpage.html#hire">Hire Me</a></li>
+
+      <li><a href="secondpage.html#socials">Socials</a></li>
+
+    </ul>
+
+  </nav>
+
+  <button class="subscribe-btn">Subscribe</button>
+
+</header>
+
+
+
+  <section id="home" class="intro-section">
+
+    <div class="intro-text">
+
+      <h1>I am Hareem Farrukh</h1>
+
+      <p>And I'm a Graphic Designer.Born artist and skilled writer.Able to adapt to any command for hire.</p>
+
+      <form class="email-form">
+
+        <input type="email" placeholder="Enter your email">
+
+        <button type="submit">Let's Start</button>
+
+      </form>
+
+    </div>
+
+    <div class="intro-image">
+
+      <img src="profile.jpg" alt="Hareem Farrukh Portrait">
+
+    </div>
+
+  </section>
+
+
+
+  <section id="about" class="about-section">
+
+    <div class="about-image">
+
+      <img src="profile.jpg" alt="Hareem Farrukh">
+
+    </div>
+
+    <div class="about-content">
+
+      <h2>About Me</h2>
+
+      <h3>Photographer & Designer</h3>
+
+      <p>
+
+        I am a passionate graphical designer. Art is my passion whether it's depicted in photographs , words or paint and most importantly through graphics. I've designed numerous Canva flyers and Posters, even business portfolios. I can create any other custom canva design you desire.
+
+      </p>
+
+      <button>Let's Talk</button>
+
+    </div>
+
+  </section>
+
+
+
+</body>
+
+</html>
